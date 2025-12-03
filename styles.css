@@ -1,0 +1,1011 @@
+:root {
+    --primary-color: #A0522D; /* A warm, inviting brown */
+    --secondary-color: #FFC107; /* A warm, inviting yellow/orange */
+    --accent-color: #00C853; /* A fresh green for highlights */
+    --text-dark: #212529;
+    --text-medium: #495057;
+    --text-light: #6c757d;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+    --border-light: #e9ecef;
+    --shadow-light: rgba(0, 0, 0, 0.08);
+    --shadow-medium: rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Modern and clean font */
+    line-height: 1.7;
+    color: var(--text-medium);
+    background-image: url('public/background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif; /* Stronger headings */
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.navbar {
+    background-color: rgba(33, 37, 41, 0.98); /* Darker, more professional navbar */
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px var(--shadow-medium);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.logo svg {
+    stroke: var(--secondary-color); /* Use secondary color for logo */
+}
+
+.brand-name {
+    color: var(--bg-white);
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--secondary-color);
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: var(--secondary-color);
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
+
+.btn-apply {
+    background-color: var(--primary-color);
+    color: var(--bg-white);
+    padding: 0.7rem 1.8rem;
+    border-radius: 30px; /* More rounded buttons */
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.3);
+}
+
+.btn-apply:hover {
+    background-color: #5a52d6; /* Slightly darker primary */
+    color: var(--bg-white);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(108, 99, 255, 0.4);
+}
+
+.hero-section {
+    margin-top: 90px; /* Adjust for fixed navbar */
+    height: 550px; /* Slightly taller hero */
+    background-image: url('public/Careers Banner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 4rem;
+    color: var(--bg-white);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 4rem;
+}
+
+.hero-overlay {
+    text-align: right;
+    max-width: 650px;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+    color: var(--bg-white);
+}
+
+.hero-subtitle {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: var(--secondary-color);
+}
+
+.hero-tagline {
+    font-size: 1.6rem;
+    font-style: italic;
+    line-height: 1.5;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2.5rem;
+}
+
+.intro-section,
+.openings-section,
+.testimonial-section,
+.application-section {
+    background-color: var(--bg-white);
+    margin: 2.5rem auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px var(--shadow-light);
+    padding: 3rem; /* Consistent padding */
+}
+
+.custom-role-section {
+    background-color: #FF8C00; /* Yellowish-orange background */
+    margin: 2.5rem auto;
+    border-radius: 20px; /* More rounded corners */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3); /* Deeper shadow */
+    padding: 4rem 3rem; /* Increased padding */
+    text-align: center;
+    color: var(--bg-white); /* White text for this section */
+    position: relative;
+    overflow: hidden;
+}
+
+.section-title {
+    font-size: 2.8rem;
+    color: var(--primary-color);
+    margin-bottom: 1.2rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 2rem;
+    color: var(--text-dark);
+    margin-bottom: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.intro-text {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    color: var(--text-medium);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-description {
+    font-size: 1.15rem;
+    color: var(--text-light);
+    margin-bottom: 3.5rem;
+    line-height: 1.9;
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+}
+
+.job-card {
+    background: var(--bg-light);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 2.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px var(--shadow-medium);
+    border-color: var(--primary-color);
+}
+
+.job-title {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin-bottom: 0.7rem;
+    font-weight: 700;
+}
+
+.job-location {
+    color: var(--text-light);
+    margin-bottom: 1.2rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.job-description {
+    color: var(--text-medium);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+}
+
+.btn-learn-more {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    border: none;
+    padding: 0.9rem 1.8rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1.05rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(255, 193, 7, 0.3);
+}
+
+.btn-learn-more:hover {
+    background-color: #ffb300; /* Slightly darker secondary */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 193, 7, 0.4);
+}
+
+.custom-role-section .section-title {
+    color: var(--bg-white); /* White title */
+    font-size: 3.2rem; /* Larger font size */
+    font-weight: 800; /* Bolder */
+    margin-bottom: 2rem;
+}
+
+.custom-role-text {
+    font-size: 1.25rem; /* Slightly larger font */
+    line-height: 1.8;
+    color: var(--bg-white); /* White text */
+    margin-bottom: 1.8rem;
+    text-align: center;
+    max-width: 900px; /* Wider text area */
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 500;
+}
+
+.custom-role-text strong {
+    font-weight: 700;
+    font-size: 1.35rem;
+}
+
+.testimonial-intro {
+    font-size: 1.15rem;
+    color: var(--text-light);
+    margin-bottom: 2.5rem;
+    line-height: 1.9;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.testimonial-card {
+    background: var(--bg-light);
+    border-left: 5px solid var(--primary-color); /* Use primary color for accent */
+    padding: 2.5rem;
+    border-radius: 12px;
+    margin-top: 3rem;
+    box-shadow: 0 4px 20px var(--shadow-light);
+}
+
+.testimonial-text {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--text-dark);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.application-intro {
+    font-size: 1.15rem;
+    color: var(--text-medium);
+    margin-bottom: 1.5rem;
+    line-height: 1.9;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.application-form {
+    margin-top: 3.5rem;
+    background-color: var(--bg-white);
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px var(--shadow-light);
+}
+
+.form-section {
+    margin-bottom: 3.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.form-section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.form-section-title {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 1.8rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.7rem;
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="file"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(160, 82, 45, 0.2);
+    background-color: var(--bg-white);
+}
+
+.form-group small {
+    display: block;
+    margin-top: 0.6rem;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.radio-group {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 0.8rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: normal;
+    color: var(--text-medium);
+}
+
+.radio-group input[type="radio"] {
+    accent-color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.checkbox-group {
+    margin-top: 2.5rem;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: normal;
+    color: var(--text-medium);
+}
+
+.checkbox-group input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.btn-submit {
+    background-color: var(--primary-color);
+    color: var(--bg-white);
+    border: none;
+    padding: 1.2rem 3.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 3rem;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 6px 15px rgba(160, 82, 45, 0.3);
+}
+
+.btn-submit:hover {
+    background-color: #8B4513; /* Slightly darker brown */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(160, 82, 45, 0.4);
+}
+
+.btn-custom-apply {
+    background-color: var(--bg-white); /* White background */
+    color: #FF8C00; /* Orange text */
+    border: none;
+    padding: 1.2rem 3rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 700; /* Bolder text */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 2.5rem; /* Spacing from text */
+    display: inline-block; /* For centering and sizing */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+}
+
+.btn-custom-apply:hover {
+    background-color: #f0f0f0; /* Slightly darker white on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: var(--bg-white);
+    margin: 5% auto;
+    padding: 3rem;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 850px;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 10px 40px var(--shadow-medium);
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.close {
+    color: var(--text-light);
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.3s ease;
+}
+
+.close:hover,
+.close:focus {
+    color: var(--text-dark);
+}
+
+.job-detail-title {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+.job-detail-meta {
+    color: var(--text-light);
+    margin-bottom: 2.5rem;
+    font-size: 1.05rem;
+}
+
+.job-detail-section {
+    margin-bottom: 2.5rem;
+}
+
+.job-detail-section h3 {
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+}
+
+.job-detail-section p,
+.job-detail-section ul {
+    color: var(--text-medium);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.job-detail-section ul {
+    margin-left: 2.5rem;
+    margin-top: 1rem;
+    list-style: disc;
+}
+
+.job-detail-section li {
+    margin-bottom: 0.8rem;
+}
+
+.btn-apply-now {
+    background-color: var(--primary-color);
+    color: var(--bg-white);
+    border: none;
+    padding: 1.1rem 2.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-top: 3rem;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 6px 15px rgba(160, 82, 45, 0.3);
+}
+
+.btn-apply-now:hover {
+    background-color: #8B4513; /* Slightly darker brown */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(160, 82, 45, 0.4);
+}
+
+.success-message {
+    text-align: center;
+    padding: 4rem;
+}
+
+.success-message h2 {
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+}
+
+.success-message p {
+    font-size: 1.2rem;
+    color: var(--text-medium);
+    line-height: 1.8;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .nav-container {
+        padding: 0 1.5rem;
+    }
+
+    .custom-role-section {
+        padding: 3rem 2rem;
+    }
+
+    .custom-role-section .section-title {
+        font-size: 2.8rem;
+    }
+
+    .custom-role-text {
+        font-size: 1.1rem;
+    }
+
+    .hero-section {
+        height: 450px;
+        padding: 0 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 3.5rem;
+    }
+
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-tagline {
+        font-size: 1.3rem;
+    }
+
+    .container {
+        padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.6rem;
+    }
+
+    .intro-section,
+    .openings-section,
+    .custom-role-section,
+    .testimonial-section,
+    .application-section {
+        margin: 2rem auto;
+        padding: 2.5rem;
+    }
+
+    .job-grid {
+        gap: 2rem;
+    }
+
+    .job-card {
+        padding: 2rem;
+    }
+
+    .form-section-title {
+        font-size: 1.6rem;
+    }
+
+    .modal-content {
+        margin: 8% auto;
+        padding: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.8rem 0;
+    }
+
+    .custom-role-section {
+        padding: 2.5rem 1.5rem;
+        margin: 1.5rem auto;
+    }
+
+    .custom-role-section .section-title {
+        font-size: 2.2rem;
+    }
+
+    .custom-role-text {
+        font-size: 1rem;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+    }
+
+    .btn-apply {
+        padding: 0.5rem 1.2rem;
+        font-size: 0.9rem;
+    }
+
+    .hero-section {
+        height: 350px;
+        padding: 0 1.5rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-content {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .hero-overlay {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .hero-title {
+        font-size: 1.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 2.8rem;
+    }
+
+    .hero-tagline {
+        font-size: 1.1rem;
+    }
+
+    .container {
+        padding: 3rem 1rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.4rem;
+    }
+
+    .intro-text,
+    .section-description,
+    .custom-role-text,
+    .testimonial-intro,
+    .application-intro {
+        font-size: 1rem;
+    }
+
+    .job-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .job-title {
+        font-size: 1.4rem;
+    }
+
+    .btn-learn-more {
+        padding: 0.8rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .testimonial-text {
+        font-size: 1.05rem;
+    }
+
+    .application-form {
+        padding: 2rem;
+    }
+
+    .form-section-title {
+        font-size: 1.4rem;
+    }
+
+    .form-group label {
+        font-size: 1rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.8rem;
+        font-size: 0.95rem;
+    }
+
+    .btn-submit {
+        padding: 1rem 2.5rem;
+        font-size: 1.1rem;
+    }
+
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+        padding: 2rem;
+    }
+
+    .close {
+        font-size: 28px;
+        top: 1rem;
+        right: 1.5rem;
+    }
+
+    .job-detail-title {
+        font-size: 2rem;
+    }
+
+    .job-detail-section h3 {
+        font-size: 1.5rem;
+    }
+
+    .btn-apply-now {
+        padding: 1rem 2rem;
+        font-size: 1.05rem;
+    }
+
+    .success-message h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-name {
+        font-size: 1.2rem;
+    }
+
+    .custom-role-section {
+        padding: 2rem 1rem;
+        margin: 1rem auto;
+    }
+
+    .custom-role-section .section-title {
+        font-size: 1.8rem;
+    }
+
+    .custom-role-text {
+        font-size: 0.9rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .hero-section {
+        height: 300px;
+    }
+
+    .hero-subtitle {
+        font-size: 2.2rem;
+    }
+
+    .hero-title {
+        font-size: 1.2rem;
+    }
+
+    .hero-tagline {
+        font-size: 0.9rem;
+    }
+
+    .container {
+        padding: 2rem 0.8rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .intro-section,
+    .openings-section,
+    .custom-role-section,
+    .testimonial-section,
+    .application-section {
+        margin: 1.5rem auto;
+        padding: 1.5rem;
+    }
+
+    .job-card {
+        padding: 1.5rem;
+    }
+
+    .form-section-title {
+        font-size: 1.2rem;
+    }
+
+    .form-group label {
+        font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .btn-submit {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+
+    .modal-content {
+        padding: 1.5rem;
+    }
+
+    .job-detail-title {
+        font-size: 1.8rem;
+    }
+
+    .job-detail-section h3 {
+        font-size: 1.3rem;
+    }
+
+    .btn-apply-now {
+        padding: 0.8rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .success-message h2 {
+        font-size: 1.8rem;
+    }
+}

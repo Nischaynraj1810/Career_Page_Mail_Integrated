@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untitled Needleworks Careers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <rect x="5" y="8" width="30" height="24" rx="2" stroke="#FFA500" stroke-width="2"/>
+                    <line x1="12" y1="15" x2="28" y2="15" stroke="#FFA500" stroke-width="2"/>
+                    <line x1="12" y1="20" x2="28" y2="20" stroke="#FFA500" stroke-width="2"/>
+                    <line x1="12" y1="25" x2="22" y2="25" stroke="#FFA500" stroke-width="2"/>
+                </svg>
+                <span class="brand-name">Untitled Needleworks</span>
+            </div>
+            <div class="nav-links">
+                <a href="#careers" class="nav-link active">Careers</a>
+                <a href="#apply" class="nav-link btn-apply">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+           
+        </div>
+    </section>
+
+    <section class="intro-section">
+        <div class="container">
+            <h2 class="section-title">Careers at Untitled Needleworks</h2>
+            <h3 class="section-subtitle">Your Next Chapter Starts Here.</h3>
+            <p class="intro-text">
+                We're not just building a product; we're building a team. A team of curious, passionate, and
+                driven individuals who want to make a real impact. We believe that great ideas can come
+                from anywhere, and we're looking for the brilliant minds who will help us shape the future.
+            </p>
+            <p class="intro-text">
+                This isn't just a job. It's a journey. Are you ready to join us?
+            </p>
+        </div>
+    </section>
+
+    <section class="openings-section">
+        <div class="container">
+            <h2 class="section-title">Find Your Fit: Our Current Openings</h2>
+            <p class="section-description">
+                We know exactly where we need help right now. These are the roles we're actively looking to
+                fill. Take a look and see if one has your name on it.
+            </p>
+
+            <div class="job-grid">
+                <div class="job-card" data-job="marketing">
+                    <h3 class="job-title">Marketing & Growth Intern</h3>
+                    <p class="job-location">Location: Remote</p>
+                    <p class="job-description">
+                        Help us tell our story to the world. You'll be working on social media, content
+                        creation, and analyzing market trends...
+                    </p>
+                    <button class="btn-learn-more" onclick="showJobDetails('marketing')">Learn More & Apply</button>
+                </div>
+
+                <div class="job-card" data-job="frontend">
+                    <h3 class="job-title">Software Development Intern (Frontend)</h3>
+                    <p class="job-location">Location: Remote</p>
+                    <p class="job-description">
+                        Love building beautiful, functional user interfaces? Join our engineering team
+                        and help build the face of our product...
+                    </p>
+                    <button class="btn-learn-more" onclick="showJobDetails('frontend')">Learn More & Apply</button>
+                </div>
+
+                <div class="job-card" data-job="operations">
+                    <h3 class="job-title">Business Operations Intern</h3>
+                    <p class="job-location">Location: Remote</p>
+                    <p class="job-description">
+                        Be the glue that holds us together. You'll help streamline processes, support
+                        the team, and keep the engine running...
+                    </p>
+                    <button class="btn-learn-more" onclick="showJobDetails('operations')">Learn More & Apply</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="custom-role-section">
+        <div class="container">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <h2 class="section-title"><strong>Don't See Your Perfect Role? Chart Your Own Course.</strong></h2>
+            <p class="custom-role-text">
+                Here's the deal: We believe that exceptional talent doesn't always fit into a predefined box. We're growing fast, and we know we don't have all the answers. Maybe your perfect role at our company doesn't even exist yet.
+            </p>
+            <p class="custom-role-text">
+                If you're passionate about what we do and believe you have a unique set of skills that could help us win, we want to hear from you. We've been known to create a new position for the right person.
+            </p>
+            <p class="custom-role-text">
+                <strong>Don't wait for an opening. Show us why we need you.</strong>
+            </p>
+            <a href="#apply" class="btn-custom-apply">Apply with Your Own Vision</a>
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <div class="container">
+            <h2 class="section-title">Hear From Our Team</h2>
+            <p class="testimonial-intro">
+                Don't just take our word for it. See what our current team members and alumni have to say
+                about their journey with us.
+            </p>
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "I actually pitched my own role. I saw a gap in their marketing, explained how I could fill it,
+                    and they created the position for me. That's how much they value proactivity and good ideas."
+                </p>
+                <p class="testimonial-author">— Employee/Intern Name, Their Role</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="application-section" id="apply">
+        <div class="container">
+            <h2 class="section-title">Let's Get to Know You</h2>
+            <p class="application-intro">
+                Ready to take the leap? Whether you're applying for one of our open roles or blazing your
+                own trail, this is where it all starts.
+            </p>
+            <p class="application-intro">
+                Fill out the details below. We read every single application because we're genuinely excited
+                to see who you are.
+            </p>
+
+            <form id="applicationForm" class="application-form">
+                <div class="form-section">
+                    <h3 class="form-section-title">1. The Basics</h3>
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name*</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Best Email*</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Contact Number*</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">2. Your Journey So Far</h3>
+
+                    <div class="form-group">
+                        <label for="education">Current Education / Highest Qualification*</label>
+                        <input type="text" id="education" name="education"
+                               placeholder='e.g., "B.Tech in Computer Science, 3rd Year"' required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="resume">Your Resume/CV*</label>
+                        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                        <small>PDF, DOCX, or a link to your online portfolio</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="certifications">Certifications & Superpowers (Optional)</label>
+                        <textarea id="certifications" name="certifications" rows="3"
+                                  placeholder="Got a special certification? A project you're incredibly proud of?"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">3. Your Future Here</h3>
+
+                    <div class="form-group">
+                        <label for="role">Which Role Are You Interested In?*</label>
+                        <select id="role" name="role" required>
+                            <option value="">Select a role</option>
+                            <option value="marketing">Marketing & Growth Intern</option>
+                            <option value="frontend">Software Development Intern (Frontend)</option>
+                            <option value="operations">Business Operations Intern</option>
+                            <option value="custom">My Recommended Position</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="story">Tell Us Your Story (Why Us?)*</label>
+                        <textarea id="story" name="story" rows="6" required
+                                  placeholder="This is your moment. Why are you excited about Untitled Needleworks?"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="availability">Your Availability*</label>
+                        <input type="text" id="availability" name="availability" required
+                               placeholder='e.g., "June 2026 - August 2026, full-time"'>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">4. The Final Details (How You Found Us)</h3>
+
+                    <div class="form-group">
+                        <label for="howHeard">How did you hear about us?*</label>
+                        <select id="howHeard" name="howHeard" required>
+                            <option value="">Select an option</option>
+                            <option value="linkedin">LinkedIn</option>
+                            <option value="university">University Job Board</option>
+                            <option value="team">Team Member</option>
+                            <option value="news">News Article</option>
+                            <option value="website">Our Website</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Did someone from our team refer you?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="referred" value="no" checked> No</label>
+                            <label><input type="radio" name="referred" value="yes"> Yes</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="referrerGroup" style="display: none;">
+                        <label for="referrer">Awesome! Who can we thank?</label>
+                        <input type="text" id="referrer" name="referrer"
+                               placeholder="Referrer's Name and EMP ID">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">5. Logistics & Legal</h3>
+
+                    <div class="form-group">
+                        <label>Work Authorization*</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="workAuth" value="yes" required> Yes</label>
+                            <label><input type="radio" name="workAuth" value="no"> No</label>
+                        </div>
+                        <small>Are you legally authorized to work in this location?</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timezone">Timezone*</label>
+                        <input type="text" id="timezone" name="timezone" required
+                               placeholder='e.g., "PST (UTC-8)", "IST (UTC+5:30)"'>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">6. Alignment</h3>
+
+                    <div class="form-group">
+                        <label for="compensation">Compensation Expectations (Optional)</label>
+                        <input type="text" id="compensation" name="compensation"
+                               placeholder="What are your stipend/salary expectations?">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">7. The Human Touch</h3>
+
+                    <div class="form-group">
+                        <label for="additional">Anything else you'd like to share? (Optional)</label>
+                        <textarea id="additional" name="additional" rows="4"
+                                  placeholder="Is there a project you're particularly proud of? A link to a portfolio we missed?"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="terms" required>
+                        I agree to the Terms & Conditions
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit My Application</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="jobModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="jobDetailsContent"></div>
+        </div>
+    </div>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content success-message">
+            <span class="close">&times;</span>
+            <h2>Application Submitted Successfully!</h2>
+            <p>Thank you for your interest in joining Untitled Needleworks. We'll review your application and get back to you soon.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
